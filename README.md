@@ -10,3 +10,6 @@ Site estático de estudos em português. Abra `index.html` em um navegador ou pu
 4. Publique. Não são necessários banco de dados, servidor ou variáveis de ambiente.
 
 As marcações são guardadas no armazenamento local do navegador e não são sincronizadas entre dispositivos. A conversa original contém uma introdução e a Aula 01. As aulas 02–15 foram desenvolvidas posteriormente para o site, com exemplos fictícios, exercícios e referências. O material é educacional e não substitui a consulta às fontes oficiais e aos profissionais responsáveis.
+
+
+A trilha possui 18 aulas. As aulas 16–18 aprofundam autenticação, consulta DUIMP e notificações; `integracoes.html` reúne referências e um fluxo proposto. O código dos sistemas kanban-ssr e consulta duimp não integra este repositório.
