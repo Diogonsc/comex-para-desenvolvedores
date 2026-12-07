@@ -13,3 +13,5 @@ As marcações são guardadas no armazenamento local do navegador e não são si
 
 
 A trilha possui 18 aulas. As aulas 16–18 aprofundam autenticação, consulta DUIMP e notificações; `integracoes.html` reúne referências e um fluxo proposto. O código dos sistemas kanban-ssr e consulta duimp não integra este repositório.
+
+O catálogo em `endpoints.html` apresenta uma cópia local dos contratos OpenAPI oficiais consultados em dezembro de 2026 e uma transcrição das operações de webhooks. Confira sempre os contratos atuais nas fontes oficiais; o catálogo não envia requisições.
